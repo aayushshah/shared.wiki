@@ -1,5 +1,3 @@
-# Useful Links
-
 ## Certifications
 
 ### Amazon Web Services (AWS Certified)
